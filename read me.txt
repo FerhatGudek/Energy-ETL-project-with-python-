@@ -1,0 +1,2 @@
+python energy_etl.py --in raw.csv --out-dir ./artifacts  ile ilgili dosyayı çalıştırabilirsiniz.
+Ferhat Gudek

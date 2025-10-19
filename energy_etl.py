@@ -43,4 +43,4 @@ if __name__ == "__main__":
 
     process_data(args.input_csv, args.output_dir)
 
-# bu kod yapay zekadan da yardım alınarak yapılmıştır !
+
